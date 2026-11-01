@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>JavaScript</title>
+</head>
+
+<body>
+    <button onclick="myfunction()">Execute</button>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+
+    <script>
+        var a = 3;
+        function myfunction() {
+            var b = 5;
+            document.getElementById("demo").innerHTML = a + b;
+            document.getElementById("demo2").innerHTML = b;
+        }
+        document.getElementById("demo1").innerHTML = a;
+    </script>
+</body>
+
+</html>
