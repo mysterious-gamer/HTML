@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Multiplication Using Functions</title>
+    </head>
+    <body>
+        <h1>Multiplication Using Functions</h1>
+        <p>This page multiplies two numbers with a function.</p>
+        <input type="number" id="number1" placeholder="Enter first number">
+        <br><br>
+        <input type="number" id="number2" placeholder="Enter second number">
+        <br><br>
+        <button onclick="multiply()">Multiply the numbers.</button>
+        <p id="result"></p>
+
+        <script>
+            function multiply()
+            {
+                var num1 = document.getElementById("number1").value;
+                var num2 = document.getElementById("number2").value;
+                var product = num1 * num2;
+                document.getElementById("result").innerHTML = num1 + "x" + num2 + " = " + product;
+            }
+        </script>
+    </body>
+</html>
