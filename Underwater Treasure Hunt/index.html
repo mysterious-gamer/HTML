@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Underwater Treasure Hunt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Underwater Treasure Hunt</h1>
+    <h2>Coins: <span id="score">0</span></h2>
+    <p id="message">Explore the treasure chests!</p>
+
+    <div id="ocean">
+
+        <img id="chest1" src="closed.png" onmouseover="showClue('Something is shining!')" onmouseout="hideClue()"
+            onclick="openChest('chest1', 5)">
+
+        <img id="chest2" src="closed.png" onmouseover="showClue('A surprise awaits!')" onmouseout="hideClue()"
+            onclick="openChest('chest2', 10)">
+
+        <img id="chest3" src="closed.png" onmouseover="showClue('This one feels heavy!')" onmouseout="hideClue()"
+            onclick="openChest('chest3', 15)">
+    </div>
+
+    <button onclick="restart()">Play Again!</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
