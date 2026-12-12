@@ -130,3 +130,25 @@ footer {
     padding-left: 8px;
     border-left: 4px solid var(--orange);
 }
+
+.timeline li {
+    padding: 0 0 24px 24px;
+    border-left: 4px solid var(--orange);
+}
+
+.timeline li:nth-child(2) {
+    border-color: limegreen;
+}
+
+.timeline li:nth-child(3) {
+    border-color: pink;
+}
+
+.timeline li:nth-child(4) {
+    border-color: aquamarine;
+}
+
+.timeline p {
+    margin: 0;
+    color: var(--muted);
+}
